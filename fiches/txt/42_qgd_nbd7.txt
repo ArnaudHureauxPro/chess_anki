@@ -1,0 +1,9 @@
+[QUEEN'S GAMBIT DECLINED - NOIRS]
+
+RECTO:
+Position après 1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Bg5 Be7 5.e3 O-O 6.Nf3
+Setup classique du QGD
+
+VERSO:
+6...Nbd7
+(Développer le cavalier dame, préparer ...c5 ou ...dxc4)

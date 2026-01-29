@@ -1,0 +1,13 @@
+[QUEEN'S GAMBIT DECLINED - NOIRS]
+
+RECTO:
+Quelle est la séquence complète de base du QGD ?
+
+VERSO:
+1.d4 d5
+2.c4 e6
+3.Nc3 Nf6
+4.Bg5 Be7
+5.e3 O-O
+6.Nf3 Nbd7
+7.Rc1 c6

@@ -1,0 +1,10 @@
+[QUEEN'S GAMBIT DECLINED - NOIRS]
+
+RECTO:
+QGD après 1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.Nf3
+Les blancs jouent une variante calme (pas Bg5)
+
+VERSO:
+4...Be7 puis 5...O-O
+Même développement, mais plus flexible
+Le fou c8 sera plus facile à développer

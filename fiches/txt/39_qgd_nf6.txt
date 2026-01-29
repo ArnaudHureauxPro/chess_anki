@@ -1,0 +1,9 @@
+[QUEEN'S GAMBIT DECLINED - NOIRS]
+
+RECTO:
+Position après 1.d4 d5 2.c4 e6 3.Nc3
+Les blancs développent leur cavalier
+
+VERSO:
+3...Nf6
+(Développer et attaquer e4 si les blancs prennent sur d5)

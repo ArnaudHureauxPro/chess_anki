@@ -1,0 +1,10 @@
+[GIUOCO PIANO - BLANCS]
+
+RECTO:
+Giuoco Piano : Pourquoi roquer AVANT de jouer c3 et d4 ?
+
+VERSO:
+Parce que :
+- Le centre va s'ouvrir (d4)
+- Le roi sera en danger au centre
+- On peut ensuite attaquer avec le roi en sécurité

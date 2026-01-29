@@ -1,0 +1,10 @@
+[GIUOCO PIANO - BLANCS]
+
+RECTO:
+Giuoco Piano : PIÈGE si vous jouez Ng5 trop tôt (avant d3 et O-O)
+
+VERSO:
+...Nxe4!
+Si Nxf7 → Qh4! (attaque f2 et le cavalier)
+Les blancs perdent du matériel
+⚠️ TOUJOURS d3 + O-O avant Ng5

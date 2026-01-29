@@ -1,0 +1,12 @@
+[DÉFENSE FRANÇAISE - NOIRS]
+
+RECTO:
+Défense Française : Où développer votre fou de cases blanches (c8) ?
+
+VERSO:
+PROBLÈME : Il est souvent bloqué par vos pions e6 et d5
+
+Solutions :
+1. ...Bd7 (développement modeste)
+2. ...b6 puis ...Ba6 (fianchetto)
+3. Échanger les pions au centre d'abord

@@ -1,0 +1,10 @@
+[GIUOCO PIANO - BLANCS]
+
+RECTO:
+Position après c3, les noirs jouent ...d6 pour soutenir e5
+Vous êtes prêt à jouer d4
+
+VERSO:
+d4 exd4
+cxd4 (reprendre avec le pion c)
+(Ouvre le jeu, libère le fou c1, contrôle le centre)

@@ -1,0 +1,10 @@
+[GIUOCO PIANO - BLANCS]
+
+RECTO:
+Giuoco Piano : Où développer le fou de cases blanches (c1) ?
+
+VERSO:
+Options principales :
+- Bg5 (clouer le cavalier f6)
+- Be3 (contrôler d4 et développer calmement)
+- Bf4 (contrôler e5)

@@ -1,0 +1,11 @@
+[DÉFENSE FRANÇAISE - NOIRS]
+
+RECTO:
+Défense Française : Quel est votre plan principal au milieu de jeu ?
+
+VERSO:
+Attaquer le centre blanc avec ...c5
+Ensuite :
+- ...Nc6 (développer le cavalier dame)
+- ...Qb6 (pression sur d4 et b2)
+- ...f6 (casser la chaîne de pions)

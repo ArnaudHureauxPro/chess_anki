@@ -1,0 +1,10 @@
+[GIUOCO PIANO - BLANCS]
+
+RECTO:
+Position Giuoco Piano avec d4 joué
+Le cavalier noir f6 attaque votre pion e4
+
+VERSO:
+d5! (pousser le cavalier c6)
+Attaquer avec gain de tempo
+Si ...Ne7 → le cavalier est mal placé

@@ -1,0 +1,9 @@
+[QUEEN'S GAMBIT DECLINED - NOIRS]
+
+RECTO:
+QGD : Que faire si les blancs jouent cxd5 ?
+
+VERSO:
+Reprendre avec exd5
+Structure symétrique, position égale
+Plan : développement classique puis chercher ...c5

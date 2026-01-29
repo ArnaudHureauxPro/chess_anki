@@ -1,0 +1,9 @@
+[GIUOCO PIANO - BLANCS]
+
+RECTO:
+Position de départ (aucun coup joué)
+Vous jouez les blancs dans le Giuoco Piano
+
+VERSO:
+1. e4
+(Contrôler le centre avec le pion roi)

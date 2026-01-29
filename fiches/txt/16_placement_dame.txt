@@ -1,0 +1,9 @@
+[GIUOCO PIANO - BLANCS]
+
+RECTO:
+Giuoco Piano : Quelle est la case idéale pour votre dame après d4 ?
+
+VERSO:
+Qd2 ou Qe2
+- Qd2 : Connecte les tours, prépare Rad1
+- Qe2 : Soutient e4, permet Rd1 facilement

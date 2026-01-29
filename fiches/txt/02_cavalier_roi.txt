@@ -1,0 +1,9 @@
+[GIUOCO PIANO - BLANCS]
+
+RECTO:
+Les noirs viennent de jouer 1...e5
+Vous avez joué 1.e4
+
+VERSO:
+2. Nf3
+(Attaquer le pion e5 et développer une pièce)

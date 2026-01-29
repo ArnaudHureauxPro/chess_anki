@@ -1,0 +1,10 @@
+[DÉFENSE FRANÇAISE - NOIRS]
+
+RECTO:
+Position après 1.e4 e6 2.d4 d5 3.Nc3
+Les blancs défendent e4 avec le cavalier
+
+VERSO:
+3...Nf6
+(Attaquer e4 à nouveau, développer une pièce)
+Alternativement: 3...Bb4 (variante Winawer, plus agressive)

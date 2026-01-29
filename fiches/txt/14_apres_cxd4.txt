@@ -1,0 +1,9 @@
+[GIUOCO PIANO - BLANCS]
+
+RECTO:
+Position après cxd4, le centre est ouvert
+Votre fou c1 est toujours sur sa case
+
+VERSO:
+Bg5 ou Be3
+(Clouer le cavalier f6 avec Bg5, ou développer solidement avec Be3)

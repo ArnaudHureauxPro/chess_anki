@@ -1,0 +1,10 @@
+[GIUOCO PIANO - BLANCS]
+
+RECTO:
+Giuoco Piano : Les noirs roquent dame (O-O-O)
+Plan d'attaque ?
+
+VERSO:
+a4-a5 puis b4
+(Ouvrir l'aile dame avec les pions, attaquer le roi noir)
+Alternative : d5 pour fermer le centre et attaquer sur l'aile dame

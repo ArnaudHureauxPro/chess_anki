@@ -1,0 +1,12 @@
+[QUEEN'S GAMBIT DECLINED - NOIRS]
+
+RECTO:
+QGD : Où développer votre fou de cases blanches (c8) ?
+
+VERSO:
+PROBLÈME : Bloqué par e6 et d5 (comme la Française)
+
+Solutions :
+1. ...b6 puis ...Bb7 (fianchetto)
+2. ...dxc4 d'abord, puis ...Bd7
+3. Garder jusqu'au moment de jouer ...e5

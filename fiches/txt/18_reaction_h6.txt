@@ -1,0 +1,9 @@
+[GIUOCO PIANO - BLANCS]
+
+RECTO:
+Giuoco Piano : Les noirs jouent ...h6 pour attaquer votre fou g5
+
+VERSO:
+Bh4 (reculer le fou)
+Si ...g5 ensuite → Bg3 (le fou reste actif sur la grande diagonale)
+NE PAS échanger Bxf6 sans raison

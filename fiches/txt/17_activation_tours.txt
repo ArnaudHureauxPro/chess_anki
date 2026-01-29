@@ -1,0 +1,9 @@
+[GIUOCO PIANO - BLANCS]
+
+RECTO:
+Position après d4 avec centre ouvert
+Vos tours sont toujours en a1 et f1
+
+VERSO:
+Rad1 puis Rfe1
+(Tour dame sur colonne d, tour roi soutient e4 et prépare e5)

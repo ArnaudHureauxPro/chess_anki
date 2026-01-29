@@ -1,0 +1,9 @@
+[GIUOCO PIANO - BLANCS]
+
+RECTO:
+Giuoco Piano : Quelle est la poussée de pion clé sur l'aile roi ?
+
+VERSO:
+f4 (au bon moment)
+But : Ouvrir la colonne f, attaquer e5, activer la tour f1
+⚠️ Attention : Seulement si le roi est en sécurité et les pièces bien placées

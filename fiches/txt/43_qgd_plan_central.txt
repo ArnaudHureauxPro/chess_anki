@@ -1,0 +1,9 @@
+[QUEEN'S GAMBIT DECLINED - NOIRS]
+
+RECTO:
+QGD : Quel est votre plan principal au milieu de jeu ?
+
+VERSO:
+Deux plans principaux :
+1. Minorité attaque : ...c5 pour casser le centre blanc
+2. Libération : ...dxc4 puis ...e5 pour libérer vos pièces

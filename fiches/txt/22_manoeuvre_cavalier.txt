@@ -1,0 +1,10 @@
+[GIUOCO PIANO - BLANCS]
+
+RECTO:
+Giuoco Piano : Où repositionner le cavalier f3 pour attaquer ?
+
+VERSO:
+Nf3 → Nh4 → Nf5
+ou
+Nf3 → Nd2 → Nf1 → Ng3
+(Manœuvre pour attaquer f7 ou soutenir e4 et f5)

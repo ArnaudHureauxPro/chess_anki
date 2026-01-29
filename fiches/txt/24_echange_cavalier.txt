@@ -1,0 +1,14 @@
+[GIUOCO PIANO - BLANCS]
+
+RECTO:
+Giuoco Piano : Échange ou pas ?
+Les noirs proposent ...Bxf3
+
+VERSO:
+Généralement gxf3!
+Avantages :
+- Ouvre la colonne g pour l'attaque
+- Garde la paire de fous
+- Pion f3 contrôle e4
+
+Éviter Qxf3 (bloque la dame)

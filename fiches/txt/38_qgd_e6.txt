@@ -1,0 +1,10 @@
+[QUEEN'S GAMBIT DECLINED - NOIRS]
+
+RECTO:
+Position après 1.d4 d5 2.c4
+Les blancs proposent le gambit dame
+
+VERSO:
+2...e6
+(Refuser le gambit, soutenir d5 solidement)
+Alternative : 2...c6 (Slave Defense)

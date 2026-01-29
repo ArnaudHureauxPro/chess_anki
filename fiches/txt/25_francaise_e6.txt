@@ -1,0 +1,9 @@
+[DÉFENSE FRANÇAISE - NOIRS]
+
+RECTO:
+L'adversaire vient de jouer 1.e4
+Vous jouez les noirs et voulez la Défense Française
+
+VERSO:
+1...e6
+(Contrôler d5, préparer ...d5 au prochain coup)

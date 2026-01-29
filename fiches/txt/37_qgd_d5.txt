@@ -1,0 +1,9 @@
+[QUEEN'S GAMBIT DECLINED - NOIRS]
+
+RECTO:
+L'adversaire vient de jouer 1.d4
+Vous jouez les noirs et voulez le Queen's Gambit Declined
+
+VERSO:
+1...d5
+(Occuper le centre immédiatement)

@@ -1,0 +1,9 @@
+[GIUOCO PIANO - BLANCS]
+
+RECTO:
+Position après 1.e4 e5 2.Nf3 Nc6
+Les noirs défendent leur pion e5
+
+VERSO:
+3. Bc4
+(Développer le fou sur la diagonale dangereuse a2-g8, viser f7)

@@ -1,0 +1,10 @@
+[QUEEN'S GAMBIT DECLINED - NOIRS]
+
+RECTO:
+QGD : Les blancs jouent 7.Rc1 (pression sur c7)
+Que faire ?
+
+VERSO:
+7...c6
+(Soutenir d5 et préparer ...Qa5 ou ...Qb6)
+Puis développer avec ...b6 ou ...a6
